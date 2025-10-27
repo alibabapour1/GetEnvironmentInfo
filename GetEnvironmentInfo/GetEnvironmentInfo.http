@@ -1,0 +1,6 @@
+@GetEnvironmentInfo_HostAddress = http://localhost:5101
+
+GET {{GetEnvironmentInfo_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
